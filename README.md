@@ -9,7 +9,8 @@
 | `train.py` | EDA → Pipeline → CrossValidator → `model/` + `metrics.json` |
 | `predict.py` | загрузка `PipelineModel` и предсказания (id, prediction, probability) |
 | `metrics.json` | метрики последнего прогона train.py |
-| `img/` | скриншоты Spark UI (History Server по event log прогона) |
+| `img/` | скриншоты Spark UI (History Server по event log прогона) и графики `fig_*.png` |
+| `tools/make_report_charts.py` | построение графиков для отчёта |
 | `tools/holdout_proxy_labels.py` | восстановление меток holdout из утечки, только для самопроверки |
 | `experiments/leak_check.py` | эксперимент «что будет с утечками» и проверка сохранения `cv_model` |
 
